@@ -23,7 +23,7 @@ It will contain escalation matrix which will notify the responsible developer or
 | [doc.resources.com](http://docresources/) | | |
 | [learn.arcgis.com](http://learn.arcgis.com/) | | |
 | [livingatlas.arcgis.com](https://livingatlas.arcgis.com/) | | |
-| [pro.arcgis.com]() | | |
+| [pro.arcgis.com](http://pro.arcgis.com/en/pro-app/) | | |
 | [resources.arcgis.com](http://resources.arcgis.com/) | | |
 | [server.arcgis.com](http://server.arcgis.com/) | | |
 | [solutions.arcgis.com](http://solutions.arcgis.com/) | | |
