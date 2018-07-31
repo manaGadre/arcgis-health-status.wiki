@@ -28,7 +28,9 @@ It will contain escalation matrix which will notify the responsible developer or
 | [server.arcgis.com](http://server.arcgis.com/) | | |
 | [solutions.arcgis.com](http://solutions.arcgis.com/) | | |
 | Track the performance of the product websites based on the page load time. | The threshold value of the expected time. |
-| Auto-notification to an alias. In case of dysfunction send alerts to the team members informing the status of the website. |		
+| Auto-notification to an alias. In case of dysfunction send alerts to the team members informing the status of the website. |	
+|The notice board. It will display the latest updates. Error messages, status change, performance status change.| | | 	
+|Input from blogs to notice board. It will provide updates on the website. Ex: If Doc Framework team received an issue. it's showing a warning on status. now using this input, the team can send an update to notice board that work is in progress.| Particular tags will redirect the post to the notice board of the health website.| |	
 
 ***
  
