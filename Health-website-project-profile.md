@@ -65,7 +65,6 @@ It will contain escalation matrix which will notify the responsible developer or
 |  | Bradley Wertman | BWertman@esri.com |
 |  | Amie Broadbent | ABroadbent@esri.com |
 |  | Janani Janardhan | JJanardhanan@esri.com |
-| Product Engineer | Manali Gadre | MGadre@esri.com | Product Engineer involved in the planning and design phase of the project and works closely with developers and the manager. Product Engineer is responsible to run the project work smoothly. Product engineer manage issues logged on GitHub. Some issues may not be well defined or don’t necessarily need a fix. These issues are solved where other issues are labeled and assigned to the responsible person on the team. |
 
 
 #  5.	Programming-design languages/ Interfaces/Tools/ Frameworks/Servers planning to use
